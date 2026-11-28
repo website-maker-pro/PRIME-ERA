@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ПРАЙМ ЭРА — студия детейлинга в Томске | Мойка, полировка, химчистка, защита</title>
+  <meta name="description" content="Прайм Эра — студия детейлинга в Томске (Луговой переулок, 16). Лучший детейлинг 2025 по версии 2ГИС, рейтинг 4,9. Трёхфазная мойка, полировка кузова, химчистка салона, Sonax Netshield. Ежедневно 10:00–22:00.">
+  <meta name="theme-color" content="#0B0C0E">
+  <meta name="format-detection" content="telephone=no">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="ПРАЙМ ЭРА">
+  <meta property="og:title" content="ПРАЙМ ЭРА — студия детейлинга в Томске">
+  <meta property="og:description" content="Детейлинг-мойка, полировка кузова, химчистка салона и защитные покрытия. Рейтинг 4,9 · Премия 2ГИС «Лучший детейлинг 2025».">
+  <meta property="og:image" content="assets/img/hero-duo.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@400;500;600;700&display=swap&subset=cyrillic">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Шапка -->
+  <header class="header" id="site-header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="ПРАЙМ ЭРА — на главную">
+        <span class="logo__word">ПРАЙМ ЭРА</span>
+        <span class="logo__sub">DETAILING · ТОМСК</span>
+      </a>
+
+      <nav class="header__nav" aria-label="Основная навигация">
+        <a href="#directions">Направления</a>
+        <a href="#services">Прайс и услуги</a>
+        <a href="#complex-promo">Комплекс</a>
+        <a href="#studio">Студия</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:+79131017120" class="header__phone">+7 913 101-71-20</a>
+        <button type="button" class="bag-btn" id="open-drawer-btn" aria-label="Открыть выбранный комплекс услуг">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M9 5a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2M9 5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2m-6 9 2 2 4-4"/></svg>
+          <span class="bag-btn__label">Комплекс</span>
+          <span class="bag-btn__count" id="header-count" hidden>0</span>
+        </button>
+        <button type="button" class="burger" id="burger-btn" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Мобильное меню -->
+  <div class="mmenu" id="mobile-menu" aria-hidden="true">
+    <div class="mmenu__top container">
+      <span class="logo__word">ПРАЙМ ЭРА</span>
+      <button type="button" class="icon-btn" id="close-menu-btn" aria-label="Закрыть меню">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <nav class="mmenu__nav container">
+      <a href="#directions"><span>01</span>Направления</a>
+      <a href="#services"><span>02</span>Прайс и услуги</a>
+      <a href="#complex-promo"><span>03</span>Спецпредложение</a>
+      <a href="#studio"><span>04</span>О студии и зале ожидания</a>
+      <a href="#contacts"><span>05</span>Контакты и маршрут</a>
+    </nav>
+    <div class="mmenu__foot container">
+      <p><b>Луговой переулок, 16</b> · Томск</p>
+      <p class="muted">Ежедневно с 10:00 до 22:00</p>
+      <div class="mmenu__btns">
+        <a class="btn btn--gold btn--block" href="https://wa.me/79131017120?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%8E%20%D0%9F%D1%80%D0%B0%D0%B9%D0%BC%20%D0%AD%D1%80%D0%B0." target="_blank" rel="noopener">Записаться в WhatsApp</a>
+        <a class="btn btn--line btn--block" href="tel:+79131017120">+7 913 101-71-20</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- 1. HERO (3-слайдовый полноэкранный) -->
+    <section class="hero" id="hero" aria-label="Главный экран">
+      <div class="hero__bg">
+        <div class="hero__slide is-active" data-hero-slide="0">
+          <img src="assets/img/hero-duo.jpg" alt="Range Rover и Porsche 911 в студии детейлинга Прайм Эра" fetchpriority="high" style="object-position: 56% 52%;">
+        </div>
+        <div class="hero__shade" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <div class="hero__badge">
+            <span class="hero__dot"></span>
+            <span>Премия 2ГИС · Лучший детейлинг 2025 · ★ 4,9</span>
+          </div>
+
+          <h1 class="hero__title">
+            Детейлинг<br><em>нового уровня</em>
+          </h1>
+
+          <p class="hero__lead">
+            Бережная 3-фазная мойка, глубокая химчистка, полировка и&nbsp;защита кузова в&nbsp;Томске. Работаем с&nbsp;химией Sonax и&nbsp;IronOFF.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#services" class="btn btn--gold">
+              <span>Подобрать услуги</span>
+              <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+            <a href="https://wa.me/79131017120?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%8E%20%D0%9F%D1%80%D0%B0%D0%B9%D0%BC%20%D0%AD%D1%80%D0%B0." target="_blank" rel="noopener" class="btn btn--ghost">
+              Записаться в WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__bottom">
+          <div class="hero__meta-right" style="display:flex;">
+            <span>Томск · Луговой пер., 16</span>
+            <span class="sep">·</span>
+            <span>Ежедневно 10:00–22:00</span>
+          </div>
+          <a href="#services" class="hero__count" style="color: var(--gold-bright);">Смотреть прайс ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ПОЛОСА ПРЕИМУЩЕСТВ -->
+    <section class="strip" aria-label="Ключевые преимущества">
+      <div class="container strip__grid">
+        <div class="strip__item">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <div><b>Рейтинг 4,9 · 149 отзывов</b><span>Премия 2ГИС «Лучший детейлинг 2025»</span></div>
+        </div>
+        <div class="strip__item">
+          <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <div><b>Ежедневно 10:00–22:00</b><span>Удобная запись без выходных</span></div>
+        </div>
+        <div class="strip__item">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div><b>Луговой пер., 16</b><span>300 м от Белой мечети · 2 парковки</span></div>
+        </div>
+        <div class="strip__item">
+          <svg class="icon" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+          <div><b>Удобная оплата</b><span>Картой, QR-кодом, банком или наличными</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. НАПРАВЛЕНИЯ (4 визуальные карточки) -->
+    <section class="section" id="directions" aria-labelledby="directions-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Направления студии</p>
+            <h2 class="h2" id="directions-title">Полный уход за автомобилем</h2>
+          </div>
+          <p class="section-lead">Выберите направление, чтобы сразу перейти к услугам и собрать свой комплекс.</p>
+        </div>
+
+        <div class="dirs">
+          <button type="button" class="dir-card" data-jump-cat="wash">
+            <div class="dir-card__media">
+              <img src="assets/img/wash-foam.jpg" alt="Трёхфазная детейлинг-мойка Range Rover" loading="lazy">
+            </div>
+            <div class="dir-card__body">
+              <span class="dir-card__num">01</span>
+              <div>
+                <h3>Детейлинг-мойка</h3>
+                <p>6 программ · от 600 ₽</p>
+              </div>
+            </div>
+          </button>
+
+          <button type="button" class="dir-card" data-jump-cat="clean">
+            <div class="dir-card__media">
+              <img src="assets/img/polish-merc.jpg" alt="Полировка кузова Mercedes под детейлинг-светом" loading="lazy">
+            </div>
+            <div class="dir-card__body">
+              <span class="dir-card__num">02</span>
+              <div>
+                <h3>Полировка и химчистка</h3>
+                <p>Салон, кузов, мотор · от 1 500 ₽</p>
+              </div>
+            </div>
+          </button>
+
+          <button type="button" class="dir-card" data-jump-cat="extra">
+            <div class="dir-card__media">
+              <img src="assets/img/porsche-green.jpg" alt="Защитные покрытия Sonax и кварцевание на Porsche 911" loading="lazy">
+            </div>
+            <div class="dir-card__body">
+              <span class="dir-card__num">03</span>
+              <div>
+                <h3>Защита и доп. услуги</h3>
+                <p>Sonax, Антидождь, Кварц · от 350 ₽</p>
+              </div>
+            </div>
+          </button>
+
+          <button type="button" class="dir-card" data-jump-cat="clean">
+            <div class="dir-card__media">
+              <img src="assets/img/engine-camry.jpg" alt="Бережная химчистка подкапотного пространства" loading="lazy">
+            </div>
+            <div class="dir-card__body">
+              <span class="dir-card__num">04</span>
+              <div>
+                <h3>Двигатель и диски</h3>
+                <p>Диэлектрик и IronOFF · от 350 ₽</p>
+              </div>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ПРАЙС И КОНСТРУКТОР КОМПЛЕКСА -->
+    <section class="section section--alt" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Актуальный прайс-лист</p>
+            <h2 class="h2" id="services-title">Соберите свой комплекс</h2>
+          </div>
+          <p class="section-lead">Добавляйте нужные услуги — сайт сразу посчитает ориентировочную сумму и подготовит заявку в WhatsApp.</p>
+        </div>
+
+        <div class="tabs" id="service-tabs" role="tablist" aria-label="Категории услуг">
+          <!-- Генерируется из app.js -->
+        </div>
+
+        <div class="services-grid" id="services-grid">
+          <!-- Генерируется из app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ФЛАГМАНСКИЙ КОМПЛЕКС (премиальная карточка с диптихом «Салон + Кузов») -->
+    <section class="section promo-section" id="complex-promo" aria-labelledby="promo-title">
+      <div class="container">
+        <div class="promo-card" data-reveal>
+          <div class="promo-card__info">
+            <p class="eyebrow">Флагманский комплекс</p>
+            <h2 class="promo-card__title" id="promo-title">
+              Химчистка салона<br><em>+ полировка кузова</em>
+            </h2>
+
+            <div class="promo-card__price-box">
+              <b>20 000 — 25 000 ₽</b>
+              <span>одним комплексом · зависит от класса авто</span>
+            </div>
+
+            <ul class="promo-card__points">
+              <li><b>Глубокая химчистка салона:</b> бережная очистка кожи, текстиля, ковролина, потолка и пластика без запаха химии.</li>
+              <li><b>Полировка кузова:</b> убираем паутинку, потёртости и мутность лака, возвращая глубокий зеркальный блеск.</li>
+            </ul>
+
+            <div class="promo-card__cta">
+              <button type="button" class="btn btn--gold" data-add-service="complex-full">
+                Добавить комплекс в заявку
+              </button>
+              <a href="https://wa.me/79131017120?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81%20%C2%AB%D0%A5%D0%B8%D0%BC%D1%87%D0%B8%D1%81%D1%82%D0%BA%D0%B0%20%D1%81%D0%B0%D0%BB%D0%BE%D0%BD%D0%B0%20%2B%20%D0%BF%D0%BE%D0%BB%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%BA%D1%83%D0%B7%D0%BE%D0%B2%D0%B0%C2%BB%20(20%20000%E2%80%9325%20000%20%E2%82%BD)." target="_blank" rel="noopener" class="btn btn--line">
+                Уточнить в WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <div class="promo-card__diptych">
+            <div class="promo-shot" data-zoom-src="assets/img/salon-merc-mat.jpg" data-zoom-cap="Глубокая химчистка салона Mercedes-Benz — Прайм Эра">
+              <img src="assets/img/salon-merc-mat.jpg" alt="Чистый салон Mercedes-Benz после химчистки в Прайм Эра" loading="lazy">
+              <span class="promo-shot__label">01 · Салон</span>
+            </div>
+            <div class="promo-shot promo-shot--offset" data-zoom-src="assets/img/polish-merc.jpg" data-zoom-cap="Восстановительная полировка кузова — Прайм Эра">
+              <img src="assets/img/polish-merc.jpg" alt="Полировка кузова Mercedes под детейлинг-светом" loading="lazy">
+              <span class="promo-shot__label">02 · Полировка</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. О СТУДИИ И ЗАЛЕ ОЖИДАНИЯ -->
+    <section class="section" id="studio" aria-labelledby="studio-title">
+      <div class="container">
+        <div class="studio__top">
+          <div>
+            <p class="eyebrow">Почему Прайм Эра</p>
+            <h2 class="h2" id="studio-title">Комфорт, пока мы<br><em>приводим авто в идеал</em></h2>
+            <p class="studio__text">
+              Работаем без спешки и потоковой мойки — уделяем внимание каждой детали кистями, продуваем стыки турбосушкой и используем безопасную профессиональную химию.
+            </p>
+          </div>
+
+          <dl class="studio__facts">
+            <div><dt>4,9 ★</dt><dd>рейтинг по 149 оценкам на 2ГИС</dd></div>
+            <div><dt>2025</dt><dd>премия «Лучший детейлинг»</dd></div>
+            <div><dt>22+</dt><dd>программ ухода и защиты</dd></div>
+          </dl>
+        </div>
+
+        <div class="studio__photos">
+          <div class="studio__photo">
+            <img src="assets/img/lounge-massage.jpg" alt="Зал ожидания с массажным креслом в студии Прайм Эра" loading="lazy" style="object-position: center 72%;">
+            <span class="studio__tag">Зал ожидания · Массажное кресло</span>
+          </div>
+          <div class="studio__photo">
+            <img src="assets/img/lounge.jpg" alt="Уютная зона отдыха в зале ожидания Прайм Эра" loading="lazy" style="object-position: center 55%;">
+            <span class="studio__tag">Зал ожидания · Зона отдыха</span>
+          </div>
+        </div>
+
+        <div class="studio__cards">
+          <div class="studio__card">
+            <span class="studio__card-num">01</span>
+            <h3>Бережная химия</h3>
+            <p>Составы Sonax Netshield, IronOFF и диэлектрик для безопасной мойки двигателя и ЛКП.</p>
+          </div>
+          <div class="studio__card">
+            <span class="studio__card-num">02</span>
+            <h3>Детальная проработка</h3>
+            <p>3-фазная мойка, работа кистями в решётках, стыках и салоне, бережная сушка турбосушкой.</p>
+          </div>
+          <div class="studio__card">
+            <span class="studio__card-num">03</span>
+            <h3>Уютный зал ожидания</h3>
+            <p>Мягкие диваны, массажное кресло и спокойная атмосфера, пока ваш автомобиль в работе.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. КОНТАКТЫ И ЧИСТАЯ КАРТА -->
+    <section class="section section--alt" id="contacts" aria-labelledby="contacts-title">
+      <div class="container contacts__grid">
+        <div class="contacts__info">
+          <p class="eyebrow">Контакты</p>
+          <h2 class="h2" id="contacts-title">Ждём вас в студии<br><em>Прайм Эра</em></h2>
+
+          <div class="contacts__card">
+            <ul class="contacts__list">
+              <li>
+                <svg class="icon" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <div>
+                  <b>Луговой переулок, 16</b>
+                  <span>Кировский район, Томск, 634050 · 300 м от Белой соборной мечети · 2 парковки</span>
+                </div>
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <div>
+                  <b>Телефоны</b>
+                  <a href="tel:+79131017120">+7 913 101-71-20</a>
+                  <a href="tel:+73822577899">+7 (3822) 57-78-99</a>
+                </div>
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                <div>
+                  <b>График работы</b>
+                  <span>Ежедневно с 10:00 до 22:00</span>
+                </div>
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+                <div>
+                  <b>Оплата</b>
+                  <span>Картой · Наличные · QR-код · Банковский перевод</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="contacts__btns">
+            <a class="btn btn--gold" href="https://wa.me/79131017120?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20%D0%9F%D1%80%D0%B0%D0%B9%D0%BC%20%D0%AD%D1%80%D0%B0." target="_blank" rel="noopener">Написать в WhatsApp</a>
+            <a class="btn btn--line" href="tel:+79131017120">Позвонить</a>
+            <a class="btn btn--line" href="https://2gis.ru/tomsk/firm/70000001085621974" target="_blank" rel="noopener">Открыть в 2ГИС</a>
+          </div>
+        </div>
+
+        <div class="contacts__map">
+          <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=84.933504%2C56.466071%2C84.943504%2C56.471071&layer=mapnik&marker=56.468571%2C84.938504"
+            title="Карта: Прайм Эра, Луговой переулок, 16, Томск"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <a class="contacts__map-btn" href="https://yandex.ru/maps/?text=%D0%A2%D0%BE%D0%BC%D1%81%D0%BA%2C%20%D0%9B%D1%83%D0%B3%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C%2016" target="_blank" rel="noopener">
+            Проложить маршрут в Яндекс Картах →
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Футер -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <span class="logo__word">ПРАЙМ ЭРА</span>
+        <p class="footer__sub">Студия детейлинга · Томск, Луговой переулок, 16</p>
+      </div>
+      <div class="footer__links">
+        <a href="#directions">Направления</a>
+        <a href="#services">Прайс</a>
+        <a href="#studio">Студия</a>
+        <a href="#contacts">Контакты</a>
+      </div>
+      <div class="footer__right">
+        <a href="tel:+79131017120" class="footer__phone">+7 913 101-71-20</a>
+        <p>Ежедневно, 10:00–22:00</p>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 ПРАЙМ ЭРА. Студия детейлинга в Томске.</span>
+      <span>Премия 2ГИС · Лучший детейлинг 2025</span>
+    </div>
+  </footer>
+
+  <!-- Плавающая плашка выбранного комплекса (показывается, когда выбрана ≥1 услуга) -->
+  <div class="float-bar" id="float-bar" hidden>
+    <div class="container float-bar__inner">
+      <div class="float-bar__info">
+        <span id="float-count">Выбрано: 1 услуга</span>
+        <b id="float-total">от 2 200 ₽</b>
+      </div>
+      <button type="button" class="btn btn--gold btn--sm" id="float-open-btn">Оформить запись →</button>
+    </div>
+  </div>
+
+  <!-- Выдвижная панель «Ваш комплекс» -->
+  <div class="drawer" id="complex-drawer" aria-hidden="true">
+    <div class="drawer__backdrop" data-close-drawer></div>
+    <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="Ваш комплекс услуг">
+      <div class="drawer__head">
+        <h3>Ваш комплекс</h3>
+        <button type="button" class="icon-btn" data-close-drawer aria-label="Закрыть">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="drawer__body" id="drawer-body" data-lenis-prevent></div>
+      <div class="drawer__foot" id="drawer-foot"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
